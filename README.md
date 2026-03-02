@@ -130,7 +130,7 @@ source 99_tests_debug/check_row_counts.sql
 ## 👤 Author
 
 **Elie** - Data Engineering Student  
-[LinkedIn](www.linkedin.com/in/elie-njine-736b04274) | [Email](elienjinedev@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/elie-njine-736b04274) | [Email](mailto:elienjinedev@gmail.com)
 
 ## 📄 License
 
