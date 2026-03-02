@@ -1,0 +1,46 @@
+# =====================
+# Credentials & secrets
+# =====================
+*.key
+*.pem
+credentials.sql
+secrets/
+*password*
+*secret*
+*credentials*
+
+# =====================
+# Données locales (NE JAMAIS COMMIT)
+# =====================
+data/
+*.csv
+*.json
+*.parquet
+
+# =====================
+# Snowflake / SnowSQL
+# =====================
+.snowflake/
+snowsql.cnf
+
+# =====================
+# Fichiers temporaires
+# =====================
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# =====================
+# IDE
+# =====================
+.vscode/
+.idea/
+*.swp
+
+# =====================
+# Python (optionnel)
+# =====================
+.venv/
+__pycache__/
+*.pyc

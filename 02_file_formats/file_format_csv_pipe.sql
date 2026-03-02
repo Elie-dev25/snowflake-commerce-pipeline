@@ -1,0 +1,15 @@
+USE DATABASE commerce_db;
+USE SCHEMA raw;
+
+CREATE OR REPLACE FILE FORMAT ff_csv_pipe
+  TYPE = 'CSV'
+  FIELD_DELIMITER = '|'
+  SKIP_HEADER = 1
+  FIELD_OPTIONALLY_ENCLOSED_BY = '"'
+  TRIM_SPACE = TRUE
+  ERROR_ON_COLUMN_COUNT_MISMATCH = FALSE
+  NULL_IF = ('NULL', 'null', '')
+  COMMENT = 'Format CSV avec pipe pour pipeline commerce';
+
+-- Vérifier
+SHOW FILE FORMATS;
